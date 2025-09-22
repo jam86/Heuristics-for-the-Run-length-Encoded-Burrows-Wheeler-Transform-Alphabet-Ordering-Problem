@@ -1,0 +1,57 @@
+{
+    "alice29.txt": {
+        "random": "14 (240K)",
+        "cantrbry-seed": "231 (205.84K)",
+        "cantrbry-insert-seed": "319 (519.2K)"
+    },
+    "asyoulik.txt": {
+        "random": "11 (240K)",
+        "cantrbry-seed": "218 (125.32K)",
+        "cantrbry-insert-seed": "310 (399.06K)"
+    },
+    "cp.html": {
+        "random": "17 (240K)",
+        "cantrbry-seed": "176 (242.68K)",
+        "cantrbry-insert-seed": "241 (491.92K)"
+    },
+    "fields.c": {
+        "random": "10 (240K)",
+        "cantrbry-seed": "157 (249.31K)",
+        "cantrbry-insert-seed": "169 (496.97K)"
+    },
+    "grammar.lsp": {
+        "random": "11 (240K)",
+        "cantrbry-seed": "67 (65.54K)",
+        "cantrbry-insert-seed": "86 (161.88K)"
+    },
+    "lcet10.txt": {
+        "random": "11 (240K)",
+        "cantrbry-seed": "259 (340.97K)",
+        "cantrbry-insert-seed": "380 (934.5K)"
+    },
+    "plrabn12.txt": {
+        "random": "15 (240K)",
+        "cantrbry-seed": "383 (435.92K)",
+        "cantrbry-insert-seed": "457 (929.79K)"
+    },
+    "ptt5": {
+        "random": "12 (240K)",
+        "cantrbry-seed": "352 (1.25M)",
+        "cantrbry-insert-seed": "549 (3.59M)"
+    },
+    "sum": {
+        "random": "10 (240K)",
+        "cantrbry-seed": "452 (4.03M)",
+        "cantrbry-insert-seed": "561 (10M)"
+    },
+    "xargs.1": {
+        "random": "13 (240K)",
+        "cantrbry-seed": "70 (63.98K)",
+        "cantrbry-insert-seed": "102 (192.87K)"
+    },
+    "average": {
+        "random": 12.4,
+        "cantrbry-seed": 236.5,
+        "cantrbry-insert-seed": 317.4
+    }
+}

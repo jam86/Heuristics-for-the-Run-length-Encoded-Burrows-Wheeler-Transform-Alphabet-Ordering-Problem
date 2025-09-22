@@ -1,0 +1,21 @@
+{
+	"options": [
+		"row_label",
+		"File",
+		"texttt_row_labels"
+	],
+	"skip_columns": [
+		
+	],
+	"column_ordering": [
+		
+	],
+	"column_rename": {
+		"random": "Random Sampling",
+		"cantrbry-seed": "S, Lex",
+		"cantrbry-insert-seed": "I, Lex"
+	},
+	"row_label_rename": {
+		"average": "average number of updates"
+	}
+}

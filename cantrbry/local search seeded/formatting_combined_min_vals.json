@@ -1,0 +1,24 @@
+{
+	"options": [
+		"row_label",
+		"Method"
+	],
+	"skip_columns": [
+		
+	],
+	"column_ordering": [
+		"min_run_1000",
+		"min_val_1000",
+		"min_run",
+		"min_val"
+	],
+	"column_rename": {
+		"min_run_1000": "Best initialization (1000)",
+		"min_val_1000": "C (1000)",
+		"min_run": "Best initialization (all)",
+		"min_val": "C (all)"
+	},
+	"row_label_rename": {
+		
+	}
+}

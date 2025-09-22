@@ -1,0 +1,21 @@
+Create a combined data file using:
+python3 combine_fasta.py nucleotide/ 10 first10nucleotide.txt.gz first10nucleotide_info.txt
+
+Run with:
+ln -s combined/combined.txt.gz combined.txt.gz
+python3 ../../../collectPermutedBWT.py combined combined-first10-ecoli.csv.gz ../../../minimizationFDA.jar
+
+Make analysis with:
+python3 ../../../stats.py combined-first10-ecoli.csv.gz plots/a
+
+
+Also run for 150 for:
+Create:
+python3 combine_fasta.py nucleotide/ 150 combined_150.txt.gz combined_150_info.txt
+Run:
+ln -s combined_150/combined_150.txt.gz combined_150.txt.gz
+python3 ../../../collectPermutedBWT.py combined_150 combined_150.csv.gz ../../../minimizationFDA.jar
+This takes a lot of memory, run on slurm instead
+Analysis:
+python3 ../../../stats.py combined_150.csv.gz plots_150/a
+

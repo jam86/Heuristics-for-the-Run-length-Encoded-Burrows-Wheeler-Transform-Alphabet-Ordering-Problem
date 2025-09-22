@@ -1,0 +1,112 @@
+{
+    "alice29.txt": {
+        "alphabet size": 74,
+        "max": 135824,
+        "mean": 134772.96836666667,
+        "median": 134780.0,
+        "median div": 263.9031948939971,
+        "min": 133578,
+        "mode": 134804,
+        "original size": 152089,
+        "std": 262.0748765130535
+    },
+    "asyoulik.txt": {
+        "alphabet size": 68,
+        "max": 126466,
+        "mean": 125584.44828333333,
+        "median": 125590.0,
+        "median div": 222.39033277584028,
+        "min": 124512,
+        "mode": 125568,
+        "original size": 125179,
+        "std": 221.77902645513257
+    },
+    "cp.html": {
+        "alphabet size": 86,
+        "max": 18906,
+        "mean": 18658.105508333334,
+        "median": 18658.0,
+        "median div": 62.269293177235284,
+        "min": 18360,
+        "mode": 18668,
+        "original size": 24603,
+        "std": 62.747776996413165
+    },
+    "fields.c": {
+        "alphabet size": 90,
+        "max": 7254,
+        "mean": 7055.1862,
+        "median": 7056.0,
+        "median div": 44.478066555168056,
+        "min": 6850,
+        "mode": 7056,
+        "original size": 11150,
+        "std": 45.41542721983357
+    },
+    "grammar.lsp": {
+        "alphabet size": 76,
+        "max": 2906,
+        "mean": 2792.4155083333335,
+        "median": 2792.0,
+        "median div": 26.686839933100835,
+        "min": 2666,
+        "mode": 2792,
+        "original size": 3721,
+        "std": 26.44104957873137
+    },
+    "lcet10.txt": {
+        "alphabet size": 84,
+        "max": 336540,
+        "mean": 334772.95248333336,
+        "median": 334796.0,
+        "median div": 486.29352766983743,
+        "min": 332374,
+        "mode": 334910,
+        "original size": 426754,
+        "std": 481.9165454123426
+    },
+    "plrabn12.txt": {
+        "alphabet size": 81,
+        "max": 491848,
+        "mean": 489730.22695,
+        "median": 489748.0,
+        "median div": 527.8063897879942,
+        "min": 486770,
+        "mode": 489864,
+        "original size": 481861,
+        "std": 524.4088044903812
+    },
+    "ptt5": {
+        "alphabet size": 159,
+        "max": 135160,
+        "mean": 133879.93206666666,
+        "median": 133918.0,
+        "median div": 435.885052240647,
+        "min": 132374,
+        "mode": 134072,
+        "original size": 513216,
+        "std": 409.9296926527712
+    },
+    "sum": {
+        "alphabet size": 255,
+        "max": 27940,
+        "mean": 27545.554191666666,
+        "median": 27550.0,
+        "median div": 94.88654198435853,
+        "min": 27108,
+        "mode": 27562,
+        "original size": 38240,
+        "std": 95.88821862771566
+    },
+    "xargs.1": {
+        "alphabet size": 74,
+        "max": 4260,
+        "mean": 4122.0003,
+        "median": 4122.0,
+        "median div": 32.61724880712324,
+        "min": 3962,
+        "mode": 4120,
+        "original size": 4227,
+        "std": 31.072939458259604
+    }
+}

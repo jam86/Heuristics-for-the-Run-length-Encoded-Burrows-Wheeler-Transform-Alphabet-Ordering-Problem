@@ -1,0 +1,33 @@
+{
+	"options": [
+		"row_label",
+		"Method",
+		"sort_columns"
+	],
+	"skip_columns": [
+		
+	],
+	"column_ordering": [
+		
+	],
+	"column_rename": {
+		"cantrbry": "swap",
+		"cantrbry-insert": "swap + insert",
+		"cantrbry-insert-max2": "swap + insert 2",
+		"cantrbry-insertonly": "insert",
+		"cantrbry-randorder": "swap rand",
+		"cantrbry-revorder": "swap rev",
+		"cantrbry-randorder-insert": "swap + insert rand",
+		"cantrbry-insert-max2-crossover": "swap + insert 2 + crossover"
+	},
+	"row_label_rename": {
+		"cantrbry": "swap",
+		"cantrbry-insert": "swap + insert",
+		"cantrbry-insert-max2": "swap + insert 2",
+		"cantrbry-insertonly": "insert",
+		"cantrbry-randorder": "swap rand",
+		"cantrbry-revorder": "swap rev",
+		"cantrbry-randorder-insert": "swap + insert rand",
+		"cantrbry-insert-max2-crossover": "swap + insert 2 + crossover"
+	}
+}

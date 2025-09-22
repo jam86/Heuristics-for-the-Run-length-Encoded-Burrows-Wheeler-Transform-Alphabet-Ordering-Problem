@@ -1,0 +1,21 @@
+{
+	"options": [
+		"cmap",
+		"Greys",
+		"rank",
+		"fmt",
+		".0f"
+	],
+	"skip_columns": [
+		"Best Random Start"
+	],
+	"column_ordering": [
+		
+	],
+	"column_rename": {
+		"Roman alphabet": "ASCII alphabet"
+	},
+	"row_label_rename": {
+		
+	}
+}

@@ -1,0 +1,30 @@
+{
+	"options": [
+		"row_label",
+		"File",
+		"texttt_row_labels",
+		"table_name",
+		"tab:random-sample-search-percent-change",
+		"table_caption",
+		"Percentage difference compared to the original file size for each file when using the 240,000 orderings found using random sampling. The minimum, maximum, and mean percentage changes are shown for each text."
+	],
+	"skip_columns": [
+		"median",
+		"median div",
+		"mode",
+		"original size",
+		"alphabet size"
+	],
+	"column_ordering": [
+		"min",
+		"max",
+		"mean"
+	],
+	"column_rename": {
+		"min": "min % change",
+		"max": "max % change"
+	},
+	"row_label_rename": {
+		
+	}
+}

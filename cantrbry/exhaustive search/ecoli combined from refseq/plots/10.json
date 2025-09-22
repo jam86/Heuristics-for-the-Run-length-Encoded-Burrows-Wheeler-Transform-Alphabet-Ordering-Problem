@@ -1,0 +1,15 @@
+{
+    "first10nucleotide.txt.gz": {
+        "default order fitness": "",
+        "default order rank": "",
+        "max": -24132266,
+        "max order": "",
+        "mean": -24173314.666666668,
+        "median": -24157373.0,
+        "median div": 35853.76945012097,
+        "min": -24232536,
+        "min order": "",
+        "mode": -24158964,
+        "std": 40832.2871865989
+    }
+}

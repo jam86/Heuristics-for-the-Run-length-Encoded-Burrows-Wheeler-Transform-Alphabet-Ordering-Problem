@@ -1,0 +1,15 @@
+{
+    "E.coli.txt": {
+        "default order fitness": "",
+        "default order rank": "",
+        "max": 1919096,
+        "max order": "",
+        "mean": 1916762.4166666667,
+        "median": 1917395.0,
+        "median div": 1235.0076480151665,
+        "min": 1913292,
+        "min order": "",
+        "mode": 1919096,
+        "std": 1578.853379214028
+    }
+}

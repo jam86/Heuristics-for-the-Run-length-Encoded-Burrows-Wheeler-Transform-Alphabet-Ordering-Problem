@@ -1,0 +1,15 @@
+{
+    "combined_150.txt.gz": {
+        "default order fitness": "",
+        "default order rank": "",
+        "max": -663510586,
+        "max order": "",
+        "mean": -663662642.75,
+        "median": -663602445.0,
+        "median div": 125250.23541935325,
+        "min": -663878766,
+        "min order": "",
+        "mode": -663854448,
+        "std": 147634.2547060274
+    }
+}

@@ -1,0 +1,35 @@
+{
+	"options": [
+		"cmap",
+		"Greys",
+		"rank",
+		"fmt",
+		".0f"
+	],
+	"skip_columns": [
+		
+	],
+	"column_ordering": [
+		
+	],
+	"column_rename": {
+		"cantrbry-insert-seed": "I, Lex",
+		"cantrbry-insert-seed-rand": "I, Random",
+		"cantrbry-insert-seed-rev": "I, RevLex",
+		
+		"cantrbry-insert-then-swap-seed": "ItS, Lex",
+		"cantrbry-insert-then-swap-seed-rand": "ItS, Random",
+		"cantrbry-insert-then-swap-seed-rev": "ItS, RevLex",
+		
+		"cantrbry-seed": "S, Lex",
+		"cantrbry-seed-rand": "S, Random",
+		"cantrbry-seed-rev": "S, RevLex",
+		
+		"cantrbry-swap-then-insert-seed": "StI, Lex",
+		"cantrbry-swap-then-insert-seed-rand": "StI, Random",
+		"cantrbry-swap-then-insert-seed-rev": "StI, RevLex"
+	},
+	"row_label_rename": {
+		
+	}
+}

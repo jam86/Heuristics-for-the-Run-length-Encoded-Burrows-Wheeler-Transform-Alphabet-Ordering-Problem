@@ -1,0 +1,37 @@
+{
+	"options": [
+		"row_label",
+		"Method",
+		"table_name",
+		"local-search-steps-to-beat-random",
+		"table_caption",
+		"The number of local search steps to find an ordering with a fitness better than the best random sample"
+	],
+	"skip_columns": [
+		"asyoulik.txt",
+		"cp.html",
+		"fields.c",
+		"ptt5",
+		"lcet10.txt",
+		"sum"
+	],
+	"column_rename": {
+	},
+	"row_label_rename": {
+		"cantrbry-insert-seed": "I, Lex",
+		"cantrbry-insert-seed-rand": "I, Random",
+		"cantrbry-insert-seed-rev": "I, RevLex",
+		
+		"cantrbry-insert-then-swap-seed": "ItS, Lex",
+		"cantrbry-insert-then-swap-seed-rand": "ItS, Random",
+		"cantrbry-insert-then-swap-seed-rev": "ItS, RevLex",
+		
+		"cantrbry-seed": "S, Lex",
+		"cantrbry-seed-rand": "S, Random",
+		"cantrbry-seed-rev": "S, RevLex",
+		
+		"cantrbry-swap-then-insert-seed": "StI, Lex",
+		"cantrbry-swap-then-insert-seed-rand": "StI, Random",
+		"cantrbry-swap-then-insert-seed-rev": "StI, RevLex"
+	}
+}

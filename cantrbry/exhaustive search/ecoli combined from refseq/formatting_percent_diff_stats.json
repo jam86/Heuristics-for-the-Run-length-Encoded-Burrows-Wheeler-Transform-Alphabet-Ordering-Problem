@@ -1,0 +1,21 @@
+{
+	"options": [
+		
+	],
+	"skip_columns": [
+		
+	],
+	"column_ordering": [
+		"min",
+		"max",
+		"median",
+		"median div",
+		"mode"
+	],
+	"column_rename": {
+		"median div": "MAD"
+	},
+	"row_label_rename": {
+		
+	}
+}

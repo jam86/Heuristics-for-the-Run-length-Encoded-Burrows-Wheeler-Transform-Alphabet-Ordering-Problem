@@ -1,0 +1,5 @@
+Plot comparison plots with:
+# python3 ../../plotComparisonOverTimeLocalSearch.py . ../../../data/cantrbry/cantrbry/ comparison/
+
+(18 May 2023)
+python3 ../../plotComparisonOverTimeLocalSearch.py . ../data/cantrbry /dev/null ./comparison/

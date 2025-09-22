@@ -1,0 +1,122 @@
+{
+    "alice29.txt": {
+        "Best Random Sample": -12.171162937490548,
+        "Best Random Start": -11.800327439854295,
+        "ChapinTate": -12.000210403119226,
+        "FDA start": -11.369001045440498,
+        "First appearance": -11.551788755268296,
+        "InverseChapinTate": -12.073851494848412,
+        "Least frequency first": -11.520228287384361,
+        "Most frequency first": -11.514968209403705,
+        "Roman alphabet": -11.996265344633734,
+        "Vowels first": -11.69644089973634
+    },
+    "asyoulik.txt": {
+        "Best Random Sample": -0.5328369774482941,
+        "Best Random Start": 0.01837368887752738,
+        "ChapinTate": -0.6718379280869794,
+        "FDA start": 0.33791610413887313,
+        "First appearance": 0.33791610413887313,
+        "InverseChapinTate": -0.5711820672796556,
+        "Least frequency first": 0.22288083464478864,
+        "Most frequency first": 0.22607625879740215,
+        "Roman alphabet": -0.3522955128256337,
+        "Vowels first": -0.04074165794582159
+    },
+    "cp.html": {
+        "Best Random Sample": -25.374954273869037,
+        "Best Random Start": -24.54578709913425,
+        "ChapinTate": -25.36682518392066,
+        "FDA start": -24.391334390115027,
+        "First appearance": -24.358818030321505,
+        "InverseChapinTate": -25.40747063366256,
+        "Least frequency first": -24.082428972076574,
+        "Most frequency first": -24.18810714140552,
+        "Roman alphabet": -25.22050156484982,
+        "Vowels first": -24.635207088566435
+    },
+    "fields.c": {
+        "Best Random Sample": -38.56502242152467,
+        "Best Random Start": -37.488789237668165,
+        "ChapinTate": -38.90582959641256,
+        "FDA start": -37.00448430493273,
+        "First appearance": -36.80717488789237,
+        "InverseChapinTate": -38.672645739910315,
+        "Least frequency first": -36.82511210762332,
+        "Most frequency first": -36.84304932735426,
+        "Roman alphabet": -38.81614349775785,
+        "Vowels first": -37.20179372197309
+    },
+    "grammar.lsp": {
+        "Best Random Sample": -28.35259338887396,
+        "Best Random Start": -26.4176296694437,
+        "ChapinTate": -27.49260951357162,
+        "FDA start": -26.632625638269282,
+        "First appearance": -24.59016393442623,
+        "InverseChapinTate": -27.223864552539638,
+        "Least frequency first": -25.82639075517334,
+        "Most frequency first": -26.09513571620532,
+        "Roman alphabet": -27.707605482397206,
+        "Vowels first": -24.32141897339425
+    },
+    "lcet10.txt": {
+        "Best Random Sample": -22.11578567511962,
+        "Best Random Start": -21.96815964232321,
+        "ChapinTate": -22.402133313337426,
+        "FDA start": -21.603078119947323,
+        "First appearance": -21.634477942796085,
+        "InverseChapinTate": -22.411975048857187,
+        "Least frequency first": -21.77648012672406,
+        "Most frequency first": -21.77788608894117,
+        "Roman alphabet": -22.304653266284557,
+        "Vowels first": -21.784915900026714
+    },
+    "plrabn12.txt": {
+        "Best Random Sample": 1.0187585216483592,
+        "Best Random Start": 1.4300804588875216,
+        "ChapinTate": 1.1279186321366537,
+        "FDA start": 1.5180726392050818,
+        "First appearance": 1.5209780413853786,
+        "InverseChapinTate": 1.2030440313700423,
+        "Least frequency first": 1.7388832049076393,
+        "Most frequency first": 1.7384681474533112,
+        "Roman alphabet": 1.132899321588591,
+        "Vowels first": 1.4836228704958483
+    },
+    "ptt5": {
+        "Best Random Sample": -74.20696159122086,
+        "Best Random Start": -74.05575819927672,
+        "ChapinTate": -74.46922933034044,
+        "FDA start": -74.213586482105,
+        "First appearance": -74.23229205636613,
+        "InverseChapinTate": -74.4696190298042,
+        "Least frequency first": -74.19682940516273,
+        "Most frequency first": -74.19682940516273,
+        "Roman alphabet": -74.30594525501934,
+        "Vowels first": -74.23151265743859
+    },
+    "sum": {
+        "Best Random Sample": -29.110878661087863,
+        "Best Random Start": -28.441422594142256,
+        "ChapinTate": -30.543933054393307,
+        "FDA start": -29.550209205020924,
+        "First appearance": -28.859832635983263,
+        "InverseChapinTate": -30.52824267782427,
+        "Least frequency first": -29.325313807531384,
+        "Most frequency first": -29.32008368200837,
+        "Roman alphabet": -30.44979079497908,
+        "Vowels first": -28.838912133891213
+    },
+    "xargs.1": {
+        "Best Random Sample": -6.269221670215283,
+        "Best Random Start": -4.092737165838656,
+        "ChapinTate": -5.464868701206529,
+        "FDA start": -3.5249585994795365,
+        "First appearance": -3.0518097941802695,
+        "InverseChapinTate": -4.234681807428436,
+        "Least frequency first": -3.33569907735983,
+        "Most frequency first": -3.33569907735983,
+        "Roman alphabet": -4.897090134847409,
+        "Vowels first": -2.7679205110007095
+    }
+}

@@ -1,0 +1,6 @@
+Running for 1000 steps on only alice29 on the ryzen laptop
+We only run for 1 thread and 1000 steps to report in section 5
+
+java -jar "minimizationFDA.jar" "alice29.txt" LocalSearch ThreadLocalSearch =1 LocalSearchIterations 20 Seed "8154982700330878" localSearchStepLimit "1000" > output-1000/alice29.txt
+
+

@@ -1,0 +1,11 @@
+240,000 samples collected per data file
+collected with the command:
+python3 ../collect.py data/cantrbry random\ samples/cantrbry.csv.gz ../minimizationFDA.jar LA
+8th Aug 2022
+
+Output is a csv.gz with the ordering, RLE fitness from BWT with the ordering for that text, and the lyndon factors for the text and that ordering
+
+
+Plots of the data are made using:
+
+python3 plotPointsFromRandomSamplingLandscape.py random\ samples/cantrbry.csv.gz-alice29.txt.dat.gz random\ samples/cantrbry/alice29.png

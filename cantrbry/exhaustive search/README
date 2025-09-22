@@ -1,0 +1,8 @@
+Permutations of the entire alphabet space of a text
+We only do this for E.coli from the cantbry corpus and the data from ncbi
+
+python3 collectPermutedBWT.py cantrbry/data/large/permutation/ cantrbry/exhaustive\ search/large/E.coli.csv.gz minimizationFDA.jar
+
+Plot using:
+
+python3 ../../../stats.py E.coli.csv.gz . 
